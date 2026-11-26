@@ -1,0 +1,6 @@
+{
+  "name": "ElderCare Companion Agent",
+  "description": "An AI daily check-in companion for elderly adults living alone that tracks health signals, detects patterns and scams, escalates thoughtfully, and keeps family informed.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
